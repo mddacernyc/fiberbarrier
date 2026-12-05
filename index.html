@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FiberBarrier</title>
+  <meta name="description" content="FiberBarrier is a naturally derived, pre-wash treatment that stops textile microplastics from shedding during laundry, keeping them out of our waterways.">
+  <!-- Hidden from search engines; shared by direct link for Conrad Challenge judges -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#1f5fa8">
+  <link rel="icon" type="image/png" href="assets/logo-shield.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav" id="top">
+  <div class="wrap nav-inner">
+    <a href="#top" class="brand">
+      <img src="assets/logo-shield.png" alt="" width="34" height="42">
+      <span>FiberBarrier</span>
+    </a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links">
+      <a href="#story">Our Story</a>
+      <a href="#problem">The Problem</a>
+      <a href="#model">How It Works</a>
+      <a href="#impact">Impact</a>
+      <a href="#team">Team</a>
+      <a href="assets/FiberBarrier-Lean-Canvas.pdf" class="btn btn-small" target="_blank" rel="noopener">Lean Canvas</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <canvas id="hero-canvas" aria-hidden="true"></canvas>
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <h1>Protecting our environment, <span class="accent">one drop at a time.</span></h1>
+        <p class="lede">Every load of laundry sheds tiny plastic fibers into the water. FiberBarrier is a naturally derived treatment you apply <em>before</em> washing, so those fibers stay in your clothes instead of ending up in rivers, oceans, and drinking water.</p>
+        <div class="hero-cta">
+          <a href="#model" class="btn">See how it works</a>
+          <a href="#story" class="btn btn-ghost">Our story</a>
+        </div>
+        <div class="hero-proof">
+          <span class="proof-num"><span data-count="85">0</span>%+</span>
+          <span class="proof-label">of targeted textile microplastics removed in preliminary controlled testing</span>
+        </div>
+      </div>
+      <div class="hero-logo">
+        <div class="hero-mark" role="img" aria-label="FiberBarrier logo: Protecting water from microplastics">
+          <img src="assets/logo-shield-hero.png" alt="" width="760" height="800">
+          <span class="hero-word">FiberBarrier</span>
+          <span class="hero-sub">Protecting water from microplastics</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="section" id="story">
+    <div class="wrap">
+      <h2>Our Story</h2>
+      <div class="story-grid">
+        <div class="story-text">
+          <p>We are Michael Deaner and Zade Khan, and FiberBarrier began as a friendship built on two things we both care about: theatre and the environment. Theatre taught us to think creatively, take risks, and try ideas that others might dismiss. Our concern for the planet gave us a reason to point that creativity at a real scientific problem.</p>
+          <p>That problem turned out to be hiding in the laundry room. The clothes we wash every week release microscopic plastic fibers that water-treatment plants cannot fully catch. It is one of the largest sources of ocean microplastics, yet it rarely makes headlines. When we learned about the Conrad Challenge, we saw our chance to take our interest in microfiber pollution out of the classroom and build something that could make a measurable difference.</p>
+          <p>The existing fixes, like cleaning washer drains by hand or bolting filters onto machines, all try to catch fibers <strong>after</strong> they have already broken loose. So we asked a different question: why chase the fibers when you could stop them from shedding in the first place? FiberBarrier forms a protective layer on fabric before it goes into the wash, holding fibers in place at the source.</p>
+        </div>
+        <div class="story-quote">
+          <blockquote>"Clean water, better health, and a healthier environment should never depend on where you live."</blockquote>
+          <p class="quote-by">The FiberBarrier team</p>
+        </div>
+      </div>
+
+      <div class="mvv">
+        <article class="card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 2.5c3.5 4.2 6.5 7.9 6.5 11.5a6.5 6.5 0 0 1-13 0c0-3.6 3-7.3 6.5-11.5Z"/></svg>
+          </div>
+          <h3>Mission</h3>
+          <p>To cut textile microplastic pollution at its source by giving households and businesses a simple, affordable treatment that keeps fibers out of the wash water.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></svg>
+          </div>
+          <h3>Vision</h3>
+          <p>A world where doing laundry no longer pollutes our waterways, and where every community, at home and abroad, has access to clean, safe water.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.6 3.4 8.3 8 9 4.6-.7 8-4.4 8-9V6l-8-3Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
+          </div>
+          <h3>Values</h3>
+          <ul class="values">
+            <li><strong>Prevention first.</strong> Stop pollution before it starts.</li>
+            <li><strong>Safe by design.</strong> Naturally derived, organic ingredients.</li>
+            <li><strong>Evidence-driven.</strong> We measure everything and share results.</li>
+            <li><strong>Access for all.</strong> Affordable for every community.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROBLEM -->
+  <section class="section section-dark" id="problem">
+    <div class="wrap">
+      <h2>The Problem</h2>
+      <p class="section-lede">Synthetic fabrics like polyester, nylon, and acrylic are plastic. Each wash rubs loose thousands of microfibers too small to see. They drain out with the water, slip past treatment plants, and build up in rivers, lakes, oceans, and eventually the food and water we consume.</p>
+
+      <div class="stats">
+        <div class="stat">
+          <span class="stat-num">700,000</span>
+          <span class="stat-label">fibers can be released from a single 6&nbsp;kg load of synthetic laundry<sup><a href="#sources">1</a></sup></span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">~35%</span>
+          <span class="stat-label">of primary microplastics entering the ocean are estimated to come from washing synthetic textiles<sup><a href="#sources">2</a></sup></span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">Every</span>
+          <span class="stat-label">home, laundromat, and textile facility that washes fabric is part of the chain</span>
+        </div>
+      </div>
+
+      <div class="journey">
+        <h3>Where the fibers go</h3>
+        <ol class="journey-steps">
+          <li><span class="j-dot">1</span><strong>Wash</strong><small>Friction loosens fibers</small></li>
+          <li><span class="j-dot">2</span><strong>Drain</strong><small>Fibers flow out with wastewater</small></li>
+          <li><span class="j-dot">3</span><strong>Treatment</strong><small>Many slip through filters</small></li>
+          <li><span class="j-dot">4</span><strong>Waterways</strong><small>Harm aquatic ecosystems</small></li>
+          <li><span class="j-dot">5</span><strong>Us</strong><small>Affect drinking-water safety</small></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODEL -->
+  <section class="section" id="model">
+    <div class="wrap">
+      <h2>How It Works</h2>
+      <p class="section-lede">Apply FiberBarrier to clothing before laundering. It forms a protective barrier on the fabric that reduces microplastic release during washing, so fibers never enter the wash water in the first place.</p>
+
+      <div class="sim">
+        <div class="sim-controls" role="group" aria-label="Simulation mode">
+          <button class="sim-btn active" data-mode="off">Without FiberBarrier</button>
+          <button class="sim-btn" data-mode="on">With FiberBarrier</button>
+        </div>
+        <div class="sim-stage">
+          <canvas id="sim-canvas" aria-label="Animated model of a fabric releasing microfibers into wash water"></canvas>
+          <div class="sim-readout">
+            <div>
+              <span class="readout-label">Fibers released</span>
+              <span class="readout-num" id="sim-count">0</span>
+            </div>
+            <div>
+              <span class="readout-label">Fibers stopped</span>
+              <span class="readout-num" id="sim-rate">0%</span>
+            </div>
+          </div>
+        </div>
+        <p class="sim-caption">Interactive model. Toggle to compare shedding with and without a FiberBarrier coating. In preliminary controlled testing, FiberBarrier stopped more than 86% of targeted textile microplastics.</p>
+      </div>
+
+      <div class="steps">
+        <article class="step">
+          <div class="step-art">
+            <svg viewBox="0 0 120 120" aria-hidden="true">
+              <rect x="44" y="20" width="32" height="16" rx="4" class="s-teal"/>
+              <path d="M38 40h44l6 14v50a8 8 0 0 1-8 8H40a8 8 0 0 1-8-8V54l6-14Z" class="s-blue"/>
+              <rect x="44" y="62" width="32" height="28" rx="4" class="s-light"/>
+              <circle cx="96" cy="30" r="4" class="s-teal"/><circle cx="104" cy="44" r="3" class="s-teal"/><circle cx="92" cy="50" r="2.5" class="s-teal"/>
+            </svg>
+          </div>
+          <span class="step-num">01</span>
+          <h3>Apply</h3>
+          <p>Spray or apply the ready-to-use formula to clothing before it goes in the wash.</p>
+        </article>
+        <article class="step">
+          <div class="step-art">
+            <svg viewBox="0 0 120 120" aria-hidden="true">
+              <path d="M30 26 60 14l30 12v26c0 22-14 38-30 44-16-6-30-22-30-44V26Z" class="s-blue"/>
+              <path d="M40 50c8-6 14 6 22 0s14 6 18 0M40 64c8-6 14 6 22 0s14 6 18 0" class="s-line"/>
+            </svg>
+          </div>
+          <span class="step-num">02</span>
+          <h3>Protect</h3>
+          <p>The organically based compound forms a barrier that holds loose fibers to the fabric.</p>
+        </article>
+        <article class="step">
+          <div class="step-art">
+            <svg viewBox="0 0 120 120" aria-hidden="true">
+              <rect x="22" y="16" width="76" height="92" rx="10" class="s-blue"/>
+              <rect x="30" y="24" width="60" height="10" rx="3" class="s-light"/>
+              <circle cx="60" cy="70" r="26" class="s-light"/>
+              <path d="M38 74c7-5 12 5 22 0s15 5 22 0" class="s-wave"/>
+            </svg>
+          </div>
+          <span class="step-num">03</span>
+          <h3>Wash</h3>
+          <p>Launder as usual. No filters to install, no traps to empty, no extra maintenance.</p>
+        </article>
+        <article class="step">
+          <div class="step-art">
+            <svg viewBox="0 0 120 120" aria-hidden="true">
+              <path d="M60 14c16 20 30 36 30 54a30 30 0 0 1-60 0c0-18 14-34 30-54Z" class="s-teal"/>
+              <path d="M46 70l10 10 18-20" class="s-check"/>
+            </svg>
+          </div>
+          <span class="step-num">04</span>
+          <h3>Cleaner water</h3>
+          <p>Far fewer microplastics leave the machine, protecting waterways downstream.</p>
+        </article>
+      </div>
+
+      <div class="lab">
+        <h3>Inside our lab</h3>
+        <p class="section-lede">FiberBarrier is built from two safe, everyday ingredients you can find at a grocery store or pharmacy. The exact ratios and our preparation process are what make the formula work.</p>
+        <div class="lab-grid">
+          <figure class="lab-photo">
+            <img src="assets/lab-setup.jpg" alt="FiberBarrier test station: fabric swatches labeled by concentration, a sealed jar with glass marbles, used coffee filters labeled control and 1000, a digital scale, a mortar and pestle, the two ingredients, and two branded FiberBarrier spray bottles" width="1800" height="1350" loading="lazy">
+            <figcaption>Our test station. Fabric swatches are treated at different concentrations, then agitated in a sealed jar with glass marbles to mimic a wash cycle. Coffee filters collect whatever fibers shed, so we can compare an untreated control against each treated sample.</figcaption>
+          </figure>
+          <div class="ingredients">
+            <article class="ingredient">
+              <img src="assets/ingredient-pectin.jpg" alt="Box of premium fruit pectin" width="350" height="320" loading="lazy">
+              <div>
+                <h4>Fruit pectin</h4>
+                <p>A natural fiber found in the cell walls of fruits like apples and citrus. Pectin is known for forming gels and thin films, which gives FiberBarrier its coating.</p>
+              </div>
+            </article>
+            <article class="ingredient">
+              <img src="assets/ingredient-lysine.jpg" alt="Bottle of L-lysine tablets" width="230" height="420" loading="lazy">
+              <div>
+                <h4>L-lysine</h4>
+                <p>An essential amino acid sold as a common dietary supplement. Combined with pectin, it helps the film hold onto fabric and keep loose fibers in place.</p>
+              </div>
+            </article>
+            <p class="small">Both ingredients are safe, inexpensive, and widely available, which keeps FiberBarrier affordable for every household.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="compare">
+        <h3>How FiberBarrier compares</h3>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr><th></th><th>Washer filters &amp; traps</th><th>Manual drain cleaning</th><th class="hl">FiberBarrier</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Approach</td><td>Catch fibers after shedding</td><td>Remove buildup by hand</td><td class="hl">Prevent shedding at the source</td></tr>
+              <tr><td>Installation</td><td>External hardware</td><td>None</td><td class="hl">None, just apply</td></tr>
+              <tr><td>Maintenance</td><td>Periodic cleaning &amp; replacement</td><td>Tedious and frequent</td><td class="hl">None</td></tr>
+              <tr><td>Captured fibers</td><td>Must be disposed of</td><td>Must be disposed of</td><td class="hl">Stay in the fabric</td></tr>
+              <tr><td>Works anywhere</td><td>Only on equipped machines</td><td>Inconsistent</td><td class="hl">Any washer, any setting</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- IMPACT -->
+  <section class="section section-tint" id="impact">
+    <div class="wrap">
+      <h2>Impact and Feasibility</h2>
+
+      <div class="impact-grid">
+        <div class="progress-card">
+          <h3>Microplastic removal</h3>
+          <div class="bar-row">
+            <span class="bar-label">Preliminary testing</span>
+            <div class="bar"><div class="bar-fill" data-width="86"></div></div>
+            <span class="bar-val">86%+</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">Long-term goal</span>
+            <div class="bar"><div class="bar-fill bar-goal" data-width="95"></div></div>
+            <span class="bar-val">95%+</span>
+          </div>
+          <p class="small">Measured under controlled conditions. We are now expanding trials across fabrics, detergents, temperatures, and washing conditions to validate performance and durability.</p>
+        </div>
+
+        <div class="feas">
+          <div class="feas-item">
+            <h4>Low-cost ingredients</h4>
+            <p>Our organic compounds are inexpensive and readily available, keeping FiberBarrier affordable.</p>
+          </div>
+          <div class="feas-item">
+            <h4>Safe by design</h4>
+            <p>Naturally derived components, chosen for environmental and human safety.</p>
+          </div>
+          <div class="feas-item">
+            <h4>Hard to copy</h4>
+            <p>Our proprietary formulation and preparation process gives us a first-to-market edge.</p>
+          </div>
+          <div class="feas-item">
+            <h4>Ready to scale</h4>
+            <p>Planned as a mass-produced, ready-to-use bottled formula for homes and businesses.</p>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="sub">What we are measuring</h3>
+      <ul class="chips">
+        <li>Microfiber capture efficiency</li>
+        <li>Reduction in microplastic release</li>
+        <li>Downstream water quality</li>
+        <li>Material longevity</li>
+        <li>Cost per application</li>
+        <li>Scalability</li>
+        <li>User adoption</li>
+        <li>Environmental safety</li>
+        <li>Reproducibility across fabrics &amp; wash conditions</li>
+      </ul>
+
+      <h3 class="sub">Who it is for</h3>
+      <div class="audience">
+        <div class="aud"><span class="aud-emoji" aria-hidden="true">🏠</span><strong>Households</strong><small>Environmentally conscious families</small></div>
+        <div class="aud"><span class="aud-emoji" aria-hidden="true">🧺</span><strong>Laundromats</strong><small>&amp; commercial laundry facilities</small></div>
+        <div class="aud"><span class="aud-emoji" aria-hidden="true">🧵</span><strong>Apparel makers</strong><small>Textile manufacturers reducing shedding</small></div>
+        <div class="aud"><span class="aud-emoji" aria-hidden="true">🎓</span><strong>Universities</strong><small>Campus sustainability programs</small></div>
+        <div class="aud"><span class="aud-emoji" aria-hidden="true">💧</span><strong>Municipalities</strong><small>&amp; water-treatment stakeholders</small></div>
+      </div>
+
+      <div class="roadmap">
+        <h3 class="sub">Roadmap</h3>
+        <ol class="road">
+          <li class="done"><span class="road-dot"></span><strong>Proof of concept</strong><small>86%+ removal under controlled conditions</small></li>
+          <li class="now"><span class="road-dot"></span><strong>Expanded trials</strong><small>Fabrics, detergents, temperatures, wash cycles</small></li>
+          <li><span class="road-dot"></span><strong>Optimize formula</strong><small>Durability, cost per application, safety</small></li>
+          <li><span class="road-dot"></span><strong>Launch</strong><small>Retail, e-commerce, laundry suppliers &amp; partners</small></li>
+          <li><span class="road-dot"></span><strong>95%+ removal</strong><small>Profits reinvested into R&amp;D</small></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="section" id="team">
+    <div class="wrap">
+      <h2>Meet the Team</h2>
+      <p class="section-lede">We are students at Half Hollow Hills High School East. Our friendship started on the stage, and our shared concern for the environment turned it into a partnership. One of us lives in the lab, the other lives in the numbers, and FiberBarrier needs both.</p>
+      <div class="team">
+        <article class="member">
+          <div class="member-head">
+            <img class="avatar" src="assets/michael.jpg" alt="Michael Deaner" width="88" height="88">
+            <div>
+              <h3>Michael Deaner</h3>
+              <p class="role">Co-founder · Experimental Development</p>
+              <p class="school">10th Grade · Half Hollow Hills High School East</p>
+            </div>
+          </div>
+          <p>Michael leads FiberBarrier's experimental work: designing and running the laboratory procedures, sourcing the materials, and coordinating each round of testing. Once results come in, Michael reviews the data to confirm it is accurate and to spot where the formula or the method can improve. An aspiring environmentalist and a theatre performer, Michael brings the same creativity found on stage to finding new ways to protect the planet's most precious resource: water.</p>
+          <ul class="tags"><li>Lab procedures</li><li>Material sourcing</li><li>Test coordination</li><li>Theatre</li></ul>
+        </article>
+        <article class="member">
+          <div class="member-head">
+            <img class="avatar" src="assets/zade.jpg" alt="Zade Khan" width="88" height="88">
+            <div>
+              <h3>Zade Khan</h3>
+              <p class="role">Co-founder · Quantitative Analysis</p>
+              <p class="school">11th Grade · Half Hollow Hills High School East</p>
+            </div>
+          </div>
+          <p>Zade is the team's mathematical engine, performing the calculations behind every experiment, evaluating the quantitative findings, and interpreting what the results really mean, turning raw fiber counts into the removal rates you see on this site. An aspiring environmentalist and a theatre performer, Zade is driven by the belief that clean water is a basic right, not a privilege, and that the hidden sources of pollution deserve real, measurable solutions.</p>
+          <ul class="tags"><li>Calculations</li><li>Data analysis</li><li>Interpreting results</li><li>Theatre</li></ul>
+        </article>
+      </div>
+      <div class="how-we-work">
+        <h3>How we work together</h3>
+        <p>Our strengths fit together: hands-on experimentation on one side, careful analysis on the other. We question each other's assumptions, chase down results that do not make sense, and refine our methods as a team. Years of friendship give us the trust to disagree openly, and our shared passions keep us focused on turning curiosity into something that helps the environment.</p>
+      </div>
+      <div class="canvas-preview">
+        <a href="assets/FiberBarrier-Lean-Canvas.pdf" target="_blank" rel="noopener">
+          <img src="assets/lean-canvas.png" alt="FiberBarrier Lean Canvas for the Conrad Challenge" loading="lazy">
+        </a>
+        <p>Read our full business model in the <a href="assets/FiberBarrier-Lean-Canvas.pdf" target="_blank" rel="noopener">FiberBarrier Lean Canvas (PDF)</a>.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div>
+      <img src="assets/logo-full.png" alt="FiberBarrier: Protecting water from microplastics" class="footer-logo">
+    </div>
+    <div class="footer-text">
+      <p class="footer-tag">Protecting our environment, one drop at a time.</p>
+      <p>Designed for the Conrad Challenge by Michael Deaner &amp; Zade Khan.</p>
+      <div id="sources" class="sources">
+        <p><strong>Sources</strong></p>
+        <ol>
+          <li>Napper, I. E. &amp; Thompson, R. C. (2016). Release of synthetic microplastic plastic fibres from domestic washing machines. <em>Marine Pollution Bulletin</em>, 112.</li>
+          <li>Boucher, J. &amp; Friot, D. (2017). <em>Primary Microplastics in the Oceans: A Global Evaluation of Sources</em>. IUCN.</li>
+        </ol>
+      </div>
+      <p class="copy">© 2026 FiberBarrier</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
