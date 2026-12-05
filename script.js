@@ -105,7 +105,7 @@
   const countEl = document.getElementById('sim-count');
   const rateEl = document.getElementById('sim-rate');
   let sw, sh, fibers = [], mode = 'off', released = 0, lastSpawn = 0, coat = 0, simVisible = false;
-  const REDUCTION = 0.95; // visual shedding cut when coated; readout shows the measured 86%+
+  const REDUCTION = 0.95; // visual shedding cut when coated; readout shows the measured 85%+
 
   function sizeSim() {
     const dpr = window.devicePixelRatio || 1;
@@ -245,7 +245,7 @@
       fibers = [];
       released = 0;
       countEl.textContent = '0';
-      rateEl.textContent = mode === 'on' ? '86%+' : '0%';
+      rateEl.textContent = mode === 'on' ? '85%+' : '0%';
     });
   });
 
